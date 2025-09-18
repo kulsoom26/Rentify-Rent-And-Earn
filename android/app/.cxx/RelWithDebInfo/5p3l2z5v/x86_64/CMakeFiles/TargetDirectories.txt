@@ -1,0 +1,2 @@
+/Users/kulsoom/Desktop/DevConst/Rentify/android/app/.cxx/RelWithDebInfo/5p3l2z5v/x86_64/CMakeFiles/edit_cache.dir
+/Users/kulsoom/Desktop/DevConst/Rentify/android/app/.cxx/RelWithDebInfo/5p3l2z5v/x86_64/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,66 @@
+////Routes
+const String kOnBoardingScreenRoute = '/OnBoardingScreenRoute';
+const String kLoginScreenRoute = '/LoginScreenRoute';
+const String kRegisterScreenRoute = '/RegisterScreenRoute';
+const String kForgotPasswordScreenRoute = '/ForgotPasswordScreenRoute';
+const String kPersonalDetailsScreenRoute = '/PersonalDetailsScreenRoute';
+const String kVerifyIdentityScreenRoute = '/VerifyIdentityScreenRoute';
+const String kHomeScreenRoute = '/HomeScreenRoute';
+const String kRenteeHomeScreenRoute = '/RenteeHomeScreenRoute';
+const String kRenteeBottomScreenRoute = '/RenteeBottomScreenRoute';
+const String kUserManagementScreenRoute = '/UserManagementScreenRoute';
+const String kListingScreenRoute = '/ListingScreenRoute';
+const String kBookingManagementScreenRoute = '/BookingManagementScreenRoute';
+const String kUserDetailScreenRoute = '/UserDetailScreenRoute';
+const String kProductDetailScreenRoute = '/ProductDetailScreenRoute';
+const String kBookingDetailScreenRoute = '/BookingDetailScreenRoute';
+const String kAdminNotificationsScreenRoute = '/AdminNotificationsScreenRoute';
+const String kAllChatsScreenRoute = '/AllChatsScreenRoute';
+const String kChatDetailScreenRoute = '/ChatDetailScreenRoute';
+const String kRenteeBottomBarScreenRoute = '/RenteeBottomBarScreenRoute';
+const String kFilterScreenRoute = '/FilterScreenRoute';
+const String kSingleProductDetailScreenRoute =
+    '/SingleProductDetailScreenRoute';
+const String kRenterDetailScreenRoute = '/RenterDetailScreenRoute';
+const String kSearchScreenRoute = '/SearchScreenRoute';
+const String kCategoryProductSearchScreenRoute =
+    '/CategoryProductSearchScreenRoute';
+const String kRenteeNotificationsScreenRoute =
+    '/RenteeNotificationsScreenRoute';
+const String kRenteeProfileScreenRoute = '/RenteeProfileScreenRoute';
+const String kWantedItemReqScreenRoute = '/WantedItemReqScreenRoute';
+const String kRentalContractScreenRoute = '/RentalContractScreenRoute';
+const String kTermsAndConditionsScreenRoute = '/TermsAndConditionsScreenRoute';
+const String kConfirmBookingScreenRoute = '/ConfirmBookingScreenRoute';
+const String kPaymentSuccessScreenRoute = '/PaymentSuccessScreenRoute';
+const String kReturnItemScreenRoute = '/ReturnItemScreenRoute';
+const String kCustomerSupportScreenRoute = '/CustomerSupportScreenRoute';
+const String kRenterBottomBarScreenRoute = '/RenterBottomBarScreenRoute';
+const String kRenteeDetailScreenRoute = '/RenteeDetailScreenRoute';
+const String kRenteeDetailScreenRoute2 = '/RenteeDetailScreenRoute2';
+const String kRenterProfileScreenRoute = '/RenterProfileScreenRoute';
+const String kProductsFilterScreenRoute = '/ProductsFilterScreenRoute';
+const String kAddNewItemScreenRoute = '/AddNewItemScreenRoute';
+const String kEditItemScreenRoute = '/EditItemScreenRoute';
+const String kWantedItemScreenRoute = '/WantedItemScreenRoute';
+const String kPastTransactionsScreenRoute = '/PastTransactionsScreenRoute';
+const String kPayoutHistoryScreenRoute = '/PayoutHistoryScreenRoute';
+const String kWalletScreenRoute = '/WalletScreenRoute';
+const String kPayoutHistoryScreenRoute1 = '/PayoutHistoryScreenRoute1';
+const String kRenterConfirmBookingScreenRoute =
+    '/RenterConfirmBookingScreenRoute';
+const String kRentalContractScreenRoute2 = '/RentalContractScreenRoute2';
+const String kReleaseScreenRoute = '/ReleaseScreenRoute';
+const String kReturnRequestScreenRoute = '/ReturnRequestScreenRoute';
+const String kSelectLocationScreenRoute = '/SelectLocationScreenRoute';
+const String kAdminDashboardScreenRoute = '/AdminDashboardScreenRoute';
+const String kEditProfileScreenRoute = '/kEditProfileScreenRoute';
+const String kExtendBookingScreenRoute = '/ExtendBookingScreenRoute';
+const String kFavProductsScreenRoute = '/kFavProductsScreenRoute';
+const String kDirectionsScreenRoute = '/DirectionsScreenRoute';
+const String kCookiesScreenRoute = '/CookiesScreenRoute';
+const String kTermsScreenRoute = '/TermsScreenRoute';
+const String kPrivacyScreenRoute = '/PrivacyScreenRoute';
+const String kBookingDoneScreenRoute = '/BookingDoneRoute';
+const String kMyProductsScreenRoute = '/MyProductsScreenRoute';
+const String kEULARoute = '/eulaRoute';

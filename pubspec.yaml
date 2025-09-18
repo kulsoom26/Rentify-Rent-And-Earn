@@ -1,0 +1,78 @@
+name: rental_app
+description: "A new Flutter project."
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+2
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_screenutil: ^5.9.3
+  responsive_sizer: ^3.3.1
+  google_fonts: ^6.2.1
+  get: ^4.6.6
+  flutter_typeahead: ^5.2.0
+  google_maps_flutter: ^2.10.0
+  geolocator: ^13.0.2
+  geocoding: ^3.0.0
+  http: ^1.2.2
+  image_picker: ^1.1.2
+  carousel_slider: ^5.0.0
+  intl: ^0.19.0
+  table_calendar: ^3.1.2
+  timeago: ^3.7.0
+  collection: ^1.18.0
+  shared_preferences: ^2.3.5
+  firebase_core: ^3.10.0
+  firebase_auth: ^5.4.0
+  pinput: ^5.0.1
+  device_info_plus: ^11.2.1
+  flutter_image_compress: ^2.4.0
+  permission_handler: ^11.3.1
+  firebase_storage: ^12.4.1
+  shimmer: ^3.0.0
+  cached_network_image: ^3.4.1
+  cloud_firestore: ^5.6.3
+  url_launcher: ^6.3.1
+  flutter_stripe: ^11.4.0
+  flutter_dotenv: ^5.2.1
+  firebase_messaging: ^15.2.2
+  flutter_local_notifications: ^18.0.1
+  google_sign_in: ^6.2.2
+  sign_in_with_apple: ^6.1.4
+  flutter_polyline_points: ^2.1.0
+  dart_jsonwebtoken: ^3.2.0
+  basic_utils: ^5.8.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.1
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+    - assets/waiting.gif
+    - assets/payment.gif
+    - assets/successful.gif
+    - assets/rentify-4b4ab-523a4ec342f3.json
+    - .env
+
+  fonts:
+    - family: SFProDisplay
+      fonts:
+        - asset: assets/fonts/SFPROREGULAR.otf
+    - family: ClashDisplay
+      fonts:
+        - asset: assets/fonts/ClashDisplay.ttf
+    - family: Miama
+      fonts:
+        - asset: assets/fonts/Miama.otf
